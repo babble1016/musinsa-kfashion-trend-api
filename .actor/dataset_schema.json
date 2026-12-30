@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "goodsNo",
+          "brand",
+          "name",
+          "priceKrw",
+          "normalPriceKrw",
+          "priceUsdApprox",
+          "discountRatePct",
+          "reviewCount",
+          "reviewScore5",
+          "isSoldOut",
+          "productUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "goodsNo": { "label": "Goods No", "format": "number" },
+          "brand": { "label": "Brand", "format": "text" },
+          "name": { "label": "Product Name", "format": "text" },
+          "priceKrw": { "label": "Price (KRW)", "format": "number" },
+          "normalPriceKrw": { "label": "Normal Price (KRW)", "format": "number" },
+          "priceUsdApprox": { "label": "Price (USD)", "format": "number" },
+          "discountRatePct": { "label": "Discount %", "format": "number" },
+          "reviewCount": { "label": "Reviews", "format": "number" },
+          "reviewScore5": { "label": "Rating (/5)", "format": "number" },
+          "isSoldOut": { "label": "Sold Out", "format": "boolean" },
+          "productUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

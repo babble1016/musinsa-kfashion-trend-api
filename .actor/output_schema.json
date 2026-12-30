@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Musinsa K-Fashion Product Results",
+  "description": "Structured Musinsa product catalog, pricing (KRW/USD), discounts, ratings, review counts, stock status, images, and product URLs.",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Products Dataset",
+      "description": "Dataset containing extracted Musinsa K-fashion products.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
