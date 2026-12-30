@@ -1,0 +1,42 @@
+{
+  "title": "Musinsa K-Fashion Search & Ranking Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Korean or English keyword to search on Musinsa (leave empty to fetch category ranking).",
+      "default": "hoodie",
+      "editor": "textfield"
+    },
+    "category": {
+      "title": "Category Code (when keyword is empty)",
+      "type": "string",
+      "description": "Used when keyword is blank (e.g., 001 = Tops).",
+      "default": "001",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Max Products",
+      "type": "integer",
+      "description": "Maximum number of products to return (1–100).",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "sort": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sorting method for Musinsa search results.",
+      "default": "POPULAR",
+      "enum": ["POPULAR", "NEW", "PRICE_LOW", "PRICE_HIGH", "SALE_HIGH", "REVIEW"]
+    },
+    "usdRate": {
+      "title": "KRW to USD Exchange Rate",
+      "type": "number",
+      "description": "Used to compute approximate USD prices alongside KRW prices.",
+      "default": 1400
+    }
+  }
+}

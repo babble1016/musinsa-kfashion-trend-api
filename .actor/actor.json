@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "musinsa-kfashion-trend-api",
+  "title": "Musinsa K-Fashion Product & Ranking API (MCP Ready)",
+  "description": "Search Musinsa (무신사) K-fashion products, brands, KRW/USD pricing, discounts, ratings, and review counts as clean JSON. Ready for Claude, ChatGPT, and Cursor via Apify MCP.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
